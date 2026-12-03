@@ -1,42 +1,42 @@
 {
-  "date": "Wednesday, December 2, 2026",
+  "date": "Thursday, December 3, 2026",
   "weather": {
-    "temp": 57,
-    "wind": 10.5,
+    "temp": 63,
+    "wind": 12,
     "daily": {
       "time": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
       "temperature_2m_max": [
-        70.6,
-        63.2,
-        75.7,
-        79,
-        71,
-        54,
-        55
+        69.2,
+        69,
+        77.8,
+        71.2,
+        56.2,
+        61.8,
+        61.5
       ],
       "temperature_2m_min": [
-        55.6,
-        55.8,
-        58.6,
-        63.6,
-        47.1,
-        44.1,
-        46.4
+        55,
+        50.3,
+        65.3,
+        56,
+        51,
+        54,
+        54.2
       ],
       "weathercode": [
+        63,
         3,
-        55,
-        3,
-        80,
         95,
+        95,
+        3,
         3,
         3
       ]
@@ -44,24 +44,24 @@
   },
   "worldNews": [
     {
-      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "snippet": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company....",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "snippet": "Firms such as OpenAI and Anthropic are calling for upgrades to encryption following a warning by the NSA....",
       "author": "Staff Wire"
     },
     {
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "snippet": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material....",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "snippet": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says....",
       "author": "Staff Wire"
     },
     {
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "snippet": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests....",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "snippet": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
-    "title": "Dallas Mavericks Season Update",
-    "status": "Off-day"
+    "title": "Orlando Magic at Dallas Mavericks",
+    "status": "Final"
   }
 }
