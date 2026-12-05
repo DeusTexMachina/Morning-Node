@@ -1,67 +1,67 @@
 {
-  "date": "Friday, December 4, 2026",
+  "date": "Saturday, December 5, 2026",
   "weather": {
-    "temp": 71,
-    "wind": 9.1,
+    "temp": 79,
+    "wind": 15,
     "daily": {
       "time": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "temperature_2m_max": [
-        73.5,
-        75,
-        69.7,
-        58.4,
-        60.8,
-        61.8,
-        64.8
+        81.9,
+        70.7,
+        57.8,
+        61.2,
+        58.2,
+        62.5,
+        67.3
       ],
       "temperature_2m_min": [
-        52.5,
-        56.7,
-        57.4,
-        52.1,
-        50,
-        53.1,
-        53
+        61.2,
+        47.7,
+        42.9,
+        50.9,
+        53.7,
+        50.7,
+        51.6
       ],
       "weathercode": [
-        45,
-        82,
-        61,
+        81,
+        81,
         3,
         3,
         3,
+        0,
         0
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "snippet": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility....",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "snippet": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan....",
       "author": "Staff Wire"
     },
     {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "snippet": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected....",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "snippet": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October....",
       "author": "Staff Wire"
     },
     {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "snippet": "Trump's former national security adviser is sentenced to six months in prison....",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "snippet": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
-    "title": "San Antonio Spurs at Dallas Mavericks",
-    "status": "Fri, December 4th at 9:30 PM EST"
+    "title": "Dallas Mavericks Season Update",
+    "status": "Off-day"
   }
 }
