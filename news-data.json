@@ -1,61 +1,61 @@
 {
-  "date": "Sunday, December 6, 2026",
+  "date": "Monday, December 7, 2026",
   "weather": {
-    "temp": 65,
-    "wind": 30.9,
+    "temp": 50,
+    "wind": 6.1,
     "daily": {
       "time": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ],
       "temperature_2m_max": [
-        75.2,
-        54.9,
-        57.8,
-        62.7,
-        63.8,
-        69.4,
-        73.4
+        56.6,
+        57.4,
+        63.9,
+        62.1,
+        66,
+        68.9,
+        61.9
       ],
       "temperature_2m_min": [
-        49.1,
-        38.2,
-        35.3,
-        52.3,
-        51,
-        51.6,
-        55.2
+        41.5,
+        36.2,
+        45.9,
+        50.6,
+        50.3,
+        57.5,
+        47
       ],
       "weathercode": [
-        51,
         3,
         3,
         3,
         0,
-        0,
-        51
+        3,
+        80,
+        80
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "snippet": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration....",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "snippet": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks....",
       "author": "Staff Wire"
     },
     {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "snippet": "Schumer, who first won election to public office in 1974,  said on Sunday that \"this is where I pass the baton\"....",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "snippet": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days....",
       "author": "Staff Wire"
     },
     {
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "snippet": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him....",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "snippet": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair....",
       "author": "Staff Wire"
     }
   ],
