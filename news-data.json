@@ -1,67 +1,67 @@
 {
-  "date": "Tuesday, December 8, 2026",
+  "date": "Wednesday, December 9, 2026",
   "weather": {
-    "temp": 58,
-    "wind": 4,
+    "temp": 52,
+    "wind": 6.9,
     "daily": {
       "time": [
-        "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
       "temperature_2m_max": [
-        59,
-        62.7,
-        62.3,
-        66.7,
-        69.2,
-        64.3,
-        49.7
+        65.7,
+        61.4,
+        67.3,
+        74.2,
+        55.7,
+        50.9,
+        57.3
       ],
       "temperature_2m_min": [
-        34.5,
-        45.9,
-        39.9,
-        50.7,
-        55.8,
-        42.4,
-        40.7
+        42.8,
+        42.1,
+        38.2,
+        55.7,
+        41,
+        38.1,
+        44.1
       ],
       "weathercode": [
         3,
+        0,
         3,
-        0,
-        0,
         51,
-        80,
-        3
+        53,
+        85,
+        2
       ]
     }
   },
   "worldNews": [
     {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "snippet": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting....",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "snippet": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu....",
       "author": "Staff Wire"
     },
     {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "snippet": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt....",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "snippet": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia....",
       "author": "Staff Wire"
     },
     {
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "snippet": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia....",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "snippet": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
-    "title": "Dallas Mavericks Season Update",
-    "status": "Off-day"
+    "title": "Portland Trail Blazers at Dallas Mavericks",
+    "status": "Thu, December 10th at 8:00 PM EST"
   }
 }
