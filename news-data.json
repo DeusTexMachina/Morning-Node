@@ -1,67 +1,67 @@
 {
-  "date": "Wednesday, December 9, 2026",
+  "date": "Thursday, December 10, 2026",
   "weather": {
-    "temp": 52,
-    "wind": 6.9,
+    "temp": 47,
+    "wind": 2.5,
     "daily": {
       "time": [
-        "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "temperature_2m_max": [
-        65.7,
-        61.4,
-        67.3,
-        74.2,
-        55.7,
-        50.9,
-        57.3
+        63.6,
+        69.3,
+        74.1,
+        59.3,
+        52.5,
+        59.8,
+        67.4
       ],
       "temperature_2m_min": [
-        42.8,
-        42.1,
-        38.2,
-        55.7,
-        41,
-        38.1,
-        44.1
+        44.2,
+        37.9,
+        53.3,
+        42.3,
+        40.9,
+        45.4,
+        50.7
       ],
       "weathercode": [
-        3,
         0,
         3,
+        3,
         51,
-        53,
-        85,
-        2
+        3,
+        0,
+        3
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "snippet": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu....",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "snippet": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister....",
       "author": "Staff Wire"
     },
     {
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "snippet": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia....",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "snippet": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power....",
       "author": "Staff Wire"
     },
     {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "snippet": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt....",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "snippet": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
     "title": "Portland Trail Blazers at Dallas Mavericks",
-    "status": "Thu, December 10th at 8:00 PM EST"
+    "status": "Final"
   }
 }
