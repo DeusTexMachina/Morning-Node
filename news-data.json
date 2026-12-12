@@ -1,67 +1,67 @@
 {
-  "date": "Thursday, December 10, 2026",
+  "date": "Friday, December 11, 2026",
   "weather": {
-    "temp": 47,
-    "wind": 2.5,
+    "temp": 59,
+    "wind": 16.9,
     "daily": {
       "time": [
-        "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "temperature_2m_max": [
-        63.6,
-        69.3,
-        74.1,
-        59.3,
-        52.5,
-        59.8,
-        67.4
+        71.3,
+        75.7,
+        58.2,
+        52.7,
+        56.8,
+        63.8,
+        64.4
       ],
       "temperature_2m_min": [
-        44.2,
-        37.9,
-        53.3,
-        42.3,
+        38.9,
+        49.9,
         40.9,
-        45.4,
-        50.7
+        43.4,
+        44.4,
+        47.4,
+        52.1
       ],
       "weathercode": [
-        0,
         3,
         3,
+        65,
         51,
         3,
         0,
-        3
+        1
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "snippet": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister....",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "snippet": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals....",
       "author": "Staff Wire"
     },
     {
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "snippet": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power....",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "snippet": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv...",
       "author": "Staff Wire"
     },
     {
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "snippet": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer....",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "snippet": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
-    "title": "Portland Trail Blazers at Dallas Mavericks",
-    "status": "Final"
+    "title": "Dallas Mavericks Season Update",
+    "status": "Off-day"
   }
 }
