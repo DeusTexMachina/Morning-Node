@@ -1,67 +1,67 @@
 {
-  "date": "Sunday, December 13, 2026",
+  "date": "Tuesday, December 15, 2026",
   "weather": {
-    "temp": 44,
-    "wind": 17.3,
+    "temp": 36,
+    "wind": 10,
     "daily": {
       "time": [
-        "2026-12-13",
-        "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
       ],
       "temperature_2m_max": [
-        53.4,
-        47.4,
-        54.9,
-        65.1,
-        59.6,
-        58.3,
-        50.4
+        54.6,
+        63.5,
+        56.3,
+        62.6,
+        57.8,
+        67.4,
+        70.6
       ],
       "temperature_2m_min": [
-        40.5,
-        37.6,
-        32.5,
+        32.3,
+        34.6,
         45.2,
-        47.2,
-        50,
-        41.6
+        45.7,
+        45,
+        48.7,
+        53.1
       ],
       "weathercode": [
-        61,
-        71,
         0,
         0,
         0,
-        53,
-        3
+        3,
+        1,
+        1,
+        0
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Burnham will call out Putin if he joins G20 via video",
-      "snippet": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president....",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "snippet": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miam....",
       "author": "Staff Wire"
     },
     {
-      "title": "16 dead in earthquake in north-west China - state media",
-      "snippet": "Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west....",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "snippet": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace....",
       "author": "Staff Wire"
     },
     {
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "snippet": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\"....",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "snippet": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
-    "title": "Dallas Mavericks Season Update",
-    "status": "Off-day"
+    "title": "Milwaukee Bucks at Dallas Mavericks",
+    "status": "Final"
   }
 }
