@@ -1,67 +1,67 @@
 {
-  "date": "Tuesday, December 15, 2026",
+  "date": "Wednesday, December 16, 2026",
   "weather": {
-    "temp": 41,
-    "wind": 8.5,
+    "temp": 64,
+    "wind": 27.1,
     "daily": {
       "time": [
-        "2026-12-15",
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "temperature_2m_max": [
-        57.4,
-        65.6,
-        54.9,
-        60.8,
-        53.2,
-        62.8,
-        67.5
+        66.3,
+        55.9,
+        61.3,
+        57.7,
+        63.9,
+        62.1,
+        69.5
       ],
       "temperature_2m_min": [
-        32.3,
-        35.5,
-        37.3,
-        44.3,
-        41.9,
-        44.8,
-        50.3
+        37.7,
+        37.6,
+        31.6,
+        44.1,
+        47.1,
+        52.1,
+        58.3
       ],
       "weathercode": [
         0,
         0,
         0,
+        0,
+        0,
         3,
-        0,
-        0,
-        0
+        51
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "snippet": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation....",
+      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "snippet": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights....",
       "author": "Staff Wire"
     },
     {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "snippet": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners....",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "snippet": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war....",
       "author": "Staff Wire"
     },
     {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "snippet": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month....",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "snippet": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
-    "title": "Dallas Mavericks Season Update",
-    "status": "Off-day"
+    "title": "Dallas Mavericks at Brooklyn Nets",
+    "status": "Wed, December 16th at 7:30 PM EST"
   }
 }
