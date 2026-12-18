@@ -1,67 +1,67 @@
 {
-  "date": "Thursday, December 17, 2026",
+  "date": "Friday, December 18, 2026",
   "weather": {
-    "temp": 50,
-    "wind": 11.8,
+    "temp": 48,
+    "wind": 8.4,
     "daily": {
       "time": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "temperature_2m_max": [
-        55.8,
-        57.5,
-        59.6,
-        65,
-        64,
-        74.3,
-        63.3
+        61.1,
+        60.5,
+        67,
+        71.6,
+        74,
+        62.3,
+        49.3
       ],
       "temperature_2m_min": [
-        39.1,
-        33.6,
-        36.7,
-        47.3,
-        55.7,
-        59.6,
-        36.6
+        34.8,
+        32.4,
+        39.8,
+        55.9,
+        59.8,
+        40.6,
+        39.1
       ],
       "weathercode": [
-        1,
+        0,
         3,
-        0,
-        0,
-        51,
-        53,
-        55
+        3,
+        3,
+        81,
+        80,
+        71
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "snippet": "The Senate impeachment court convicts the 48-year-old of unexplained wealth....",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "snippet": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear....",
       "author": "Staff Wire"
     },
     {
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "snippet": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”....",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "snippet": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre....",
       "author": "Staff Wire"
     },
     {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "snippet": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"....",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "snippet": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
-    "title": "Dallas Mavericks at Philadelphia 76ers",
-    "status": "Thu, December 17th at 7:00 PM EST"
+    "title": "Dallas Mavericks Season Update",
+    "status": "Off-day"
   }
 }
