@@ -1,67 +1,67 @@
 {
-  "date": "Sunday, December 20, 2026",
+  "date": "Monday, December 21, 2026",
   "weather": {
-    "temp": 54,
-    "wind": 12.1,
+    "temp": 64,
+    "wind": 15.9,
     "daily": {
       "time": [
-        "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "temperature_2m_max": [
-        65.9,
-        66.6,
-        65.7,
+        65.5,
+        68.2,
+        58.6,
+        50.7,
         61.2,
-        53.4,
-        61.2,
-        61.1
+        68.3,
+        66.5
       ],
       "temperature_2m_min": [
-        42,
+        56.7,
         58.6,
-        60,
-        41.2,
-        39.5,
-        45,
-        51
+        39,
+        39.3,
+        44.3,
+        52.7,
+        52.1
       ],
       "weathercode": [
         3,
-        45,
         55,
         3,
         3,
         3,
-        1
+        0,
+        3
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "snippet": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades....",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "snippet": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China....",
       "author": "Staff Wire"
     },
     {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "snippet": "Services across the bridge have been suspended as officials inspect the structure for damage....",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "snippet": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You....",
       "author": "Staff Wire"
     },
     {
-      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-      "snippet": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu....",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "snippet": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
-    "title": "Chicago Bulls at Dallas Mavericks",
-    "status": "Final"
+    "title": "Dallas Mavericks Season Update",
+    "status": "Off-day"
   }
 }
