@@ -1,67 +1,67 @@
 {
-  "date": "Friday, December 25, 2026",
+  "date": "Saturday, December 26, 2026",
   "weather": {
-    "temp": 51,
-    "wind": 15.5,
+    "temp": 60,
+    "wind": 22.9,
     "daily": {
       "time": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "temperature_2m_max": [
-        58.8,
-        68.6,
-        56.7,
-        59.9,
-        58.3,
-        64.6,
-        73.8
+        70.1,
+        59.1,
+        59,
+        55.3,
+        62.3,
+        72.8,
+        78
       ],
       "temperature_2m_min": [
-        31.2,
-        40.7,
-        41,
-        43.9,
-        46.4,
-        46.4,
-        55.1
+        40.5,
+        38.5,
+        34.6,
+        44.7,
+        44,
+        53.2,
+        61.3
       ],
       "weathercode": [
         0,
         0,
         0,
-        0,
         3,
         3,
-        2
+        3,
+        1
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "snippet": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires....",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "snippet": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa....",
       "author": "Staff Wire"
     },
     {
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "snippet": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack....",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "snippet": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched....",
       "author": "Staff Wire"
     },
     {
-      "title": "China warns of global economic chaos over US chip law",
-      "snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"....",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "snippet": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
-    "title": "Dallas Mavericks Season Update",
-    "status": "Off-day"
+    "title": "Phoenix Suns at Dallas Mavericks",
+    "status": "Sat, December 26th at 8:00 PM EST"
   }
 }
