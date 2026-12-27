@@ -1,67 +1,67 @@
 {
-  "date": "Saturday, December 26, 2026",
+  "date": "Sunday, December 27, 2026",
   "weather": {
-    "temp": 60,
-    "wind": 22.9,
+    "temp": 51,
+    "wind": 11.8,
     "daily": {
       "time": [
-        "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "temperature_2m_max": [
-        70.1,
-        59.1,
         59,
-        55.3,
-        62.3,
-        72.8,
-        78
+        62.1,
+        58.4,
+        65.3,
+        73,
+        76.8,
+        74.3
       ],
       "temperature_2m_min": [
-        40.5,
-        38.5,
-        34.6,
-        44.7,
-        44,
-        53.2,
-        61.3
+        40.2,
+        33,
+        35.3,
+        46.1,
+        54.5,
+        59.5,
+        61.8
       ],
       "weathercode": [
         0,
         0,
-        0,
         3,
         3,
         3,
-        1
+        2,
+        80
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "snippet": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa....",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "snippet": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month....",
       "author": "Staff Wire"
     },
     {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "snippet": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched....",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "snippet": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour....",
       "author": "Staff Wire"
     },
     {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "snippet": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations....",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "snippet": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
-    "title": "Phoenix Suns at Dallas Mavericks",
-    "status": "Sat, December 26th at 8:00 PM EST"
+    "title": "Dallas Mavericks Season Update",
+    "status": "Off-day"
   }
 }
