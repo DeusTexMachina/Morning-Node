@@ -1,61 +1,61 @@
 {
-  "date": "Sunday, December 27, 2026",
+  "date": "Monday, December 28, 2026",
   "weather": {
-    "temp": 51,
-    "wind": 11.8,
+    "temp": 60,
+    "wind": 17,
     "daily": {
       "time": [
-        "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
-        "2027-01-02"
+        "2027-01-02",
+        "2027-01-03"
       ],
       "temperature_2m_max": [
-        59,
-        62.1,
-        58.4,
-        65.3,
-        73,
-        76.8,
-        74.3
+        61.5,
+        56.7,
+        60.5,
+        66.8,
+        73.8,
+        72.6,
+        71.5
       ],
       "temperature_2m_min": [
-        40.2,
-        33,
-        35.3,
-        46.1,
-        54.5,
-        59.5,
-        61.8
+        30.9,
+        31.4,
+        31.8,
+        49.5,
+        57.2,
+        59.7,
+        61.3
       ],
       "weathercode": [
         0,
-        0,
         3,
         3,
         3,
-        2,
-        80
+        3,
+        51,
+        95
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "snippet": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month....",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "snippet": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile....",
       "author": "Staff Wire"
     },
     {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "snippet": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour....",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature....",
       "author": "Staff Wire"
     },
     {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "snippet": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway....",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "snippet": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang....",
       "author": "Staff Wire"
     }
   ],
