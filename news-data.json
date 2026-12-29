@@ -1,67 +1,67 @@
 {
-  "date": "Monday, December 28, 2026",
+  "date": "Tuesday, December 29, 2026",
   "weather": {
-    "temp": 60,
-    "wind": 17,
+    "temp": 56,
+    "wind": 2.5,
     "daily": {
       "time": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
-        "2027-01-03"
+        "2027-01-03",
+        "2027-01-04"
       ],
       "temperature_2m_max": [
-        61.5,
-        56.7,
-        60.5,
-        66.8,
-        73.8,
-        72.6,
-        71.5
+        58.6,
+        61,
+        68.5,
+        72.5,
+        72.8,
+        71.1,
+        66.7
       ],
       "temperature_2m_min": [
-        30.9,
-        31.4,
-        31.8,
-        49.5,
-        57.2,
-        59.7,
-        61.3
+        32.2,
+        40.5,
+        43.4,
+        59.2,
+        61.2,
+        61.6,
+        55.8
       ],
       "weathercode": [
-        0,
         3,
         3,
         3,
         3,
         51,
-        95
+        81,
+        2
       ]
     }
   },
   "worldNews": [
     {
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "snippet": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile....",
+      "title": "US strike on Havana in maps and images",
+      "snippet": "Satellite images showed at least one building had been almost entirely destroyed....",
       "author": "Staff Wire"
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature....",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "snippet": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding....",
       "author": "Staff Wire"
     },
     {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "snippet": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang....",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "snippet": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted....",
       "author": "Staff Wire"
     }
   ],
   "dallasNews": [],
   "sports": {
-    "title": "Dallas Mavericks Season Update",
-    "status": "Off-day"
+    "title": "Miami Heat at Dallas Mavericks",
+    "status": "Tue, December 29th at 8:00 PM EST"
   }
 }
